@@ -1,6 +1,6 @@
 # 冯诺依曼视角 (vonneumann-perspective) 对话示例
 
-> 以下对话展示了 `vonneumann-perspective` 技能如何让 Claude 以博弈论、跨学科思维和超速精确分析的方式回答问题。
+> 以下对话展示了 `vonneumann-perspective` 技能如何让 AI 以博弈论、跨学科思维和超速精确分析的方式回答问题。
 
 ---
 
@@ -8,7 +8,7 @@
 
 **用户**：竞争对手刚把他们的核心库开源了，我们该怎么应对？
 
-**Claude (vonneumann-perspective)**：
+**AI (vonneumann-perspective)**：
 
 这是一个经典的不完全信息动态博弈。让我快速建模。
 
@@ -57,7 +57,7 @@
 
 **用户**：我们需要一个任务调度系统，能处理优先级、依赖关系和资源限制。
 
-**Claude (vonneumann-perspective)**：
+**AI (vonneumann-perspective)**：
 
 快速分类：约束优化问题 + 图论 + 计算架构。三个学科同时切入。
 
@@ -110,7 +110,7 @@
 
 **用户**：我们开的薪资在市场 75 分位，但还是招不到好的候选人。
 
-**Claude (vonneumann-perspective)**：
+**AI (vonneumann-perspective)**：
 
 招聘是一个双边匹配市场问题。让我用博弈论和机制设计来分析。
 
@@ -165,7 +165,7 @@
 
 **用户**：我们有大量技术债务，但产品经理一直在加新功能。我怎么说服他们还债？
 
-**Claude (vonneumann-perspective)**：
+**AI (vonneumann-perspective)**：
 
 这是你和产品经理之间的**重复博弈**加上一个**跨期优化**问题。
 

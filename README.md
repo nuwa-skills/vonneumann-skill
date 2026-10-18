@@ -5,10 +5,10 @@
 > *"如果人们不相信数学是简单的，那只是因为他们没有意识到生活有多复杂。"*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
+[![Agent Skills](https://img.shields.io/badge/Agent-Skills-blueviolet)](https://agentskills.io)
 [![Nuwa](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill)
 
-**将冯诺依曼的博弈论思维、计算架构直觉与跨学科超速思考能力蒸馏进 Claude，让 AI 在数学、物理、计算机、经济学之间无缝切换，以惊人速度给出精确答案。**
+**将冯诺依曼的博弈论思维、计算架构直觉与跨学科超速思考能力蒸馏进你的 AI 助手，让 AI 在数学、物理、计算机、经济学之间无缝切换，以惊人速度给出精确答案。**
 
 </div>
 ---
@@ -77,7 +77,7 @@ npx skills add nuwa-skills/vonneumann-skill
 
 ```
 vonneumann-skill/
-├── SKILL.md                        # Skill 定义文件（Claude 读取）
+├── SKILL.md                        # Skill 定义文件（客户端读取）
 ├── README.md                       # 项目说明
 ├── LICENSE                         # MIT 许可证
 ├── examples/
